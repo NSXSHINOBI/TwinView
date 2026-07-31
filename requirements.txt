@@ -1,0 +1,7 @@
+# TwinView dependencies
+# PyQt6 provides the GUI toolkit (menus, editor, theming, always-on-top windows).
+PyQt6>=6.6
+
+# Optional: enables Start Menu shortcut creation in installer.py
+# pip install pywin32
+pywin32>=306; platform_system == "Windows"
